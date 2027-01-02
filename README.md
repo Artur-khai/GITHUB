@@ -22,4 +22,4 @@
 | 7 | 20 последних событий за 7 дней | Свежесть и корректность таймстемпов |
 | 8 | `score` от 50 до 80 и поиск уроков по слову «Физика» | Срез средней успеваемости и фильтр по теме |
 
-**Результат:** [`queries/ONE_DAY_WORKING.sql`](queries/day1_select.sql)
+**Результат:** [`queries/ONE_DAY_WORKING.sql`](queries/ONE_DAY_WORKING.sql)
