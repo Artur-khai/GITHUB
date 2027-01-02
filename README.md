@@ -38,4 +38,4 @@
 | 7 | Условная агрегация в одну строку: всего подписок, `trial`, `monthly`, `yearly`, `active` | Сводка по тарифам и активным подпискам (`FILTER`) |
 | 8 | Корзины успеваемости: `low` (<50), `medium` (50–79), `high` (>=80) | Сегментация учеников по уровню баллов (`CASE WHEN`) |
 
-**Результат:** [`edtech_sql/queries/day2_aggregates.sql`](edtech_sql/queries/day2_aggregates.sql)
+**Результат:** [`queries/TWO_DAY_WORKING.sql`](queries/TWO_DAY_WORKING.sql)
